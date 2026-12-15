@@ -105,6 +105,12 @@ The SFT and RL recipes, the reward functions and the exact verl fork used in the
 
 [`docs/pipeline.md`](docs/pipeline.md) walks through the eleven stages, from a long broadcast to one JSONL row per stroke, and the camera-annotation tools. Each `pipeline/<module>/README.md` documents that module; some are in Chinese. The pipeline needs GPUs, `ffmpeg`, `tesseract` and a snooker ball detector. Some stages had a human review step in an internal web tool that is not released.
 
+## TODO
+
+- [ ] Release the snooker ball and table detector (the snooker-yolo code and weights). Stage 9 of the pipeline (ball tracks) needs it. Until then, the pipeline cannot be re-run end to end from this repository alone; pass your own YOLO ball-detector weights as `ball_model` in the stroke config. Evaluation and image rebuild do not need it.
+- [ ] Release the teacher-rationale generation and review tools behind the expert CoT data. `snooker-vlm` already reads their output.
+- [ ] Add the arXiv link and the author list once the paper is public.
+
 ## Citation
 
 ```bibtex

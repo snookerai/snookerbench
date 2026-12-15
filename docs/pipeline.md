@@ -12,7 +12,7 @@ Long broadcasts become stroke-level route labels in the order below. Every modul
 | 6 | Collect games | `snooker_processing` | `export_dataset.py`, `process_matches.py collect` | Writes `dataset_manifest.csv` and hard-links the game clips |
 | 7 | Overhead views | `snooker_view_classifier`, `snooker_overhead_filter` | `filter.py` | DINOv3 prototype classifier that keeps the standard overhead camera. On a human-labelled audit, 160 of 160 selected segments were correct and 1 overhead segment was missed |
 | 8 | Visits and strokes | `snooker_qualifying` | `collection_run.py`, then `batch_run.py` | Score timeline from OCR, then visits (≥ 50 points preferred) and strokes from static–moving–static cue-ball intervals. Replays are kept off the live timeline |
-| 9 | Ball tracks | `snooker_qualifying` (`detect.py`), `snooker_yolo_tracking` | `batch_run.py`, `run_all.py` | YOLO ball detector from snooker-yolo. TAPNext++ tracking with reverse tracking and resets at view cuts |
+| 9 | Ball tracks | `snooker_qualifying` (`detect.py`), `snooker_yolo_tracking` | `batch_run.py`, `run_all.py` | YOLO ball detector from snooker-yolo (not released yet). TAPNext++ tracking with reverse tracking and resets at view cuts |
 | 10 | Typed routes | `snooker_qualifying` (`event_routes.py`, `export_events.py`), `snooker_result_pack` | `export_events.py` | Start, first contact, cushions, secondary contacts, turns and stop. Unresolved events are left unknown, never filled in. P2 is the cue-ball centre at contact |
 | 11 | Dataset export | `snooker_dataset_export` | `export_dataset.py`, `prepare_release.py` | One JSONL row per stroke. Strokes with any missing event point, and the last stroke of every visit, are excluded. Train/test split by game |
 
@@ -41,7 +41,7 @@ The labels were entered in an internal labelling web app, and open replay interv
 
 ## External assets
 
-- **Ball detector weights.** These come from the snooker-yolo project. Pass their path in the stroke config (`ball_model`).
+- **Ball detector weights.** These come from the snooker-yolo project, which is not released yet (see the TODO list in the README). Pass the path of a YOLO ball detector in the stroke config (`ball_model`).
 - **DINOv3 ViT-S/16.** `snooker_view_classifier/snooker_view_classifier/download_model.py` downloads it, or set `DINOV3_MODEL` to a local copy.
 - **TAPNext++.** Place a TAPNet checkout under the tracking framework's `vendor/` folder, as described in `snooker_yolo_tracking/README.md`.
 - **Reference images.** `reference_bundle/` holds the fixed pause and overhead reference frames, with hashes. Run `process_matches.py references` once to resolve them for your installation.
