@@ -1,0 +1,8 @@
+{
+  "jobs": [
+    {"id": "zhang-f05", "title": "张安达 · 第5局", "config": "../configs/zhang/config.json"},
+    {"id": "hallworth-f10", "title": "Hallworth · 第10局", "config": "../configs/hallworth/config.json"},
+    {"id": "zhou-f03", "title": "周跃龙 · 第3局", "config": "../configs/zhou/config.json"},
+    {"id": "fu-f12", "title": "傅家俊 · 第12局", "config": "../configs/fu/config.json"}
+  ]
+}

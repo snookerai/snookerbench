@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "snooker-replay-detector"
+version = "0.1.0"
+description = "Parallel full-frame MSE detection of snooker replay bumpers"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "opencv-python-headless>=4.8",
+]
+
+[project.scripts]
+snooker-replay-detector = "snooker_replay_detector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["snooker_replay_detector*"]

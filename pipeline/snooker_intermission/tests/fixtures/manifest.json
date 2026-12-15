@@ -1,0 +1,50 @@
+[
+  {
+    "name": "stats-neil",
+    "source": "coarse-scan keyframe frame-001027.jpg of Neil Robertson vs John Higgins, 2026 Quarter-Final Session 3 broadcast",
+    "source_sha256": "be885cdc51f78b1da3e3b7c51fa925e3a444772a086b9f206a2eba7e404a341c",
+    "fixture_sha256": "ddd278ffc44a15209e1d52eeb11006a95d3c7c6a5647db7399be8d59f1eb868b"
+  },
+  {
+    "name": "stats-higgins-ronnie",
+    "source": "coarse-scan keyframe frame-001016.jpg of John Higgins vs Ronnie O Sullivan, 2026 Round 2 Session 3 broadcast",
+    "source_sha256": "42ced1fe4140b34849a21ca5313403a16ab25b44e050366128dfe2e821a5e335",
+    "fixture_sha256": "43e6d451417023435504aed19dcb9e97ada6a172e6201f7abb3aa2753fcce475"
+  },
+  {
+    "name": "stats-higgins-murphy",
+    "source": "coarse-scan keyframe frame-000883.jpg of John Higgins vs Shaun Murphy, 2026 Semi-Final Session 2 broadcast",
+    "source_sha256": "6b23ddf0bcda9e92b89394f1e387b0e7b301cfb684670e6c9928eae9a8c264b2",
+    "fixture_sha256": "5ad8cbc5b127a9e7707a8a82c9012f693c8ab1082ed1c158ae0874fb05e44f54"
+  },
+  {
+    "name": "arena-final",
+    "source": "coarse-scan keyframe frame-000906.jpg of Shaun Murphy vs Wu Yize, 2026 Final Session 4 broadcast",
+    "source_sha256": "074b0520707890f1961b0ad02ce0c85afadda390f3ccae9a7f27b0d9bcf22e9e",
+    "fixture_sha256": "57cd9f753d7438dc42271f16eb85d1b9fd58992cfc410bd50b42397d40fc3ba5"
+  },
+  {
+    "name": "player-selby",
+    "source": "coarse-scan keyframe frame-000499.jpg of Mark Selby vs Jak Jones, 2026 Round 1 Session 1 broadcast",
+    "source_sha256": "14743c825ae999be4db8882b952bf237eeb38fa3a1b15769ede3ba26856c22de",
+    "fixture_sha256": "8370390df97c8d8ba24920c2307e03f9251b933f20bec1c583ad1a7f4a619b0c"
+  },
+  {
+    "name": "crowd-final",
+    "source": "coarse-scan keyframe frame-001180.jpg of Shaun Murphy vs Wu Yize, 2026 Final Session 1 broadcast",
+    "source_sha256": "85faf8240943df5429a9c0e981143144bd3a96456f0dcbc7111b39f9dc55e7be",
+    "fixture_sha256": "684f3aee0e4256fba66333a35d62c92ef8c37bfd226f86520828984219db03c1"
+  },
+  {
+    "name": "live-start-0",
+    "source": "sample frame from game 2 of Barry Hawkins vs Mark Williams, 2026 Round 2 Session 1 broadcast",
+    "source_sha256": "6e6ee52ea727e303f5d920a73008b61623a1427747579eedcab0349ad6039491",
+    "fixture_sha256": "a875ac4f28e2993be275d39ba6fe1445bf44ea7c9b127eb5366ce43f516935a7"
+  },
+  {
+    "name": "live-start-1",
+    "source": "sample frame from game 3 of Barry Hawkins vs Mark Williams, 2026 Round 2 Session 1 broadcast",
+    "source_sha256": "ef1f2c0f7af0897a0882a550341c6bfbcd873cc591ffc2aae8df5c50210d8d18",
+    "fixture_sha256": "22ff25402505e8aeeec2283d15ac435245fac747b8ba49aec4f071682b2e82a4"
+  }
+]

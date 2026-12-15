@@ -1,0 +1,9 @@
+name: snooker-view-preprocess
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - ffmpeg>=6
+  - pip
+  - pip:
+      - -e .

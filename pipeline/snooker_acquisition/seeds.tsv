@@ -1,0 +1,3 @@
+source	year	match	url	expected_channel	authorization_basis
+youtube_wst	2024	world_championship_semifinals_highlights	https://www.youtube.com/watch?v=M3eEwy2EObY	wst	PENDING_RIGHTS_CONFIRMATION
+youtube_wst	2024	world_championship_day09_highlights	https://www.youtube.com/watch?v=ceyAE1SLKlU	wst	PENDING_RIGHTS_CONFIRMATION

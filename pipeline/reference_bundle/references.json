@@ -1,0 +1,2274 @@
+[
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/48d5599dbcc5966e099d1c0121aa1680712595d17d1f64576a9dcdc5a49b5989.jpg",
+    "seconds": 6520.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/1c7e54ff26c7e45e06d053e98199bdf1c6f2b502e527bb1da84f8bdd9386274c.jpg",
+    "seconds": 6890.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/8ae0c59717cf5ec89a6a3900ac47e13b16dc201053762d5b8d375871b8fbde20.jpg",
+    "seconds": 7255.018
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/87b61d0fc866cc085fbfa84ee3653736d6949a1232d47c72a3eedd34dbe70ff7.jpg",
+    "seconds": 550.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/3ac6af87afbd15154fe6cd8d5bd2d0a8e1e036a00159baa58cc12346a1c8883e.jpg",
+    "seconds": 630.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/41242b33e1130179d4347235e4beb1bc043b540196c63450513a8ca778decc6b.jpg",
+    "seconds": 710.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/dda7e4133a9b9212d76995583f71ec0b53eda326cac8eb5f92174475f8671ec5.jpg",
+    "seconds": 5140.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/ee4faab080846b3b392e0411b297e98cd73211ab5d84ecdd9714110f9bbe2867.jpg",
+    "seconds": 5500.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/dfdf621d32d0eb4541dd8fcbd0cd8b93894b3f6d27e983d646929cb8588f3bf0.jpg",
+    "seconds": 5865.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/a8259bb0033daf5c49718ecaeda517a116c14032313e303901ff0311c99c155b.jpg",
+    "seconds": 7405.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/9a32e52a52cf3725a2c8302b099e2dea0b86f2def68c4157469c52f6fb83e0be.jpg",
+    "seconds": 7480.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/67054ebf4a7c02b83ed2d0fd802910b2bddb3da4068a8427f9770b03c43df045.jpg",
+    "seconds": 7555.016
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/cf877acaa84c1bd49dd42e4f3d6a9f52a5c4c45791e28437adf83ba7936359ba.jpg",
+    "seconds": 5705.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/411a60026b69c580b68d61a138db43ce07b33a09465fefd67b37688a2ee55ca8.jpg",
+    "seconds": 6070.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/12797a00ca0c298dca596e72703e4f7788c1f65c31a19dbd7297b6812a92c0f1.jpg",
+    "seconds": 6440.0
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/d0d8ce603841fb3d11906b751b0bf3308c98f4f7e0b42059b2e25d5646c67310.jpg",
+    "seconds": 6135.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/590a443aaeca1657c84d9665c317c9516201e36d7ccc3ab644a83ca269ffae52.jpg",
+    "seconds": 6495.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/49ed60522456f7fa630051695bce2cbee144277fa569cce12db8387357770b99.jpg",
+    "seconds": 6850.016
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/3fd5f97a532f2da0031828069b637e96ee88ff4b758f549575a354844decc7f4.jpg",
+    "seconds": 5755.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/f776c3c0ec22aec43c34d284ebd333427e8c8d412118f9d6842cf36452cc6d53.jpg",
+    "seconds": 6035.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/5498dccdda0eb223716367646cb9ea56b55fed6de1fa674c5028f6b935a200e0.jpg",
+    "seconds": 6315.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/7c11f7d9cf56b93cd7bbaef742197d467a4774f6d5e047b82f99660a18a21e32.jpg",
+    "seconds": 6000.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/4ba9125cbeb0639f44f2e39b205f83a27d3d629048d7b696fce5a242bafcb8b3.jpg",
+    "seconds": 6195.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/bd3abcb1830cc412cf61039a510b734f4dfb9b032fbda422003abecd67fbe13d.jpg",
+    "seconds": 6390.024
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/3e8225e27762d86647d77802b09002a4fc7cdd6f1f2ee332c9e3c09170363a7b.jpg",
+    "seconds": 6745.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/913db40cfcc7b8249f0cfc8f824ea57d544add9c25e9bf26a0576dca0f19e107.jpg",
+    "seconds": 7055.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/9d1c991a7857cf672469ad923e3a8abf76a1ada260f0bd9125473d4bf8696253.jpg",
+    "seconds": 7370.002
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/88ae19826cb8521d3c243cbdc232c1bad75d19503fdd8aba9ce3954e7ce5b7d1.jpg",
+    "seconds": 3055.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/f0d2de133841b064080e7a58b348068870a5bc9ee6febcb0a6ba61764ae9d173.jpg",
+    "seconds": 3155.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/2fbc7a66b0b6103f41821b5a8a96669b6f89ceac6663eb9a6ba0844242a6a694.jpg",
+    "seconds": 3255.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/af3eb90455a29997a9c63777fc32b702568d5ea860bdeed957daee31503381d5.jpg",
+    "seconds": 5005.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/479b71a21ce11443c94e8a91ca592d982b3e67a2614c7d3deb52f1c661e0b3ae.jpg",
+    "seconds": 5325.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/866b9efb1c3173cea0807fbbf8ba92525346cffcc5a23ab04a101b3000ab3840.jpg",
+    "seconds": 5650.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/fee30056a40ebb9adfbb8199c72c91933c84f6079471cf7db19fbcba07da46bd.jpg",
+    "seconds": 3060.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/f5ce6a1f520df944fcc9b104617c7a1a8a2ad39758ff63e1233fb84f5134e8e9.jpg",
+    "seconds": 3155.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/2c604ac789e452c9462cb11b8c4805d5619e3070768060c6cf635c9ded565e11.jpg",
+    "seconds": 3255.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/0f78a10b809535602557baf9a3fea3f8e672715b9a44604d2727e86c496f99c5.jpg",
+    "seconds": 4670.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/6c4184ce399a4822a0c34a00515904a00d0d2d89b3b52664329b7a7d067b352d.jpg",
+    "seconds": 4740.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "human",
+    "image": "images/9929b6df96ef8bf761ffe9db040c6c77739061ac3edc153a9dffb2b81ac4908a.jpg",
+    "seconds": 4815.0
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/3a3a9bbf12cf1f140ee1fb0076067b0f7a527627b16fcc0044cc33d71eb325e7.jpg",
+    "seconds": 1315.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/9bd02a84f10463933308990fef4031686ba5804b46b7d924ecf86ce6202bbd14.jpg",
+    "seconds": 1415.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/f871090779053802503a7e21e0b9eed24028ce2769f3925aa36a9e84e19d34f1.jpg",
+    "seconds": 1515.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/2f93689bce6467a6a2f29d8e7ed259217e7e5d2fcde076127cb08ff561b3362f.jpg",
+    "seconds": 4670.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/80a1564512d52551ccb76d3f2ca22ae1d4a96dd65598cef38d38c67869100d9e.jpg",
+    "seconds": 4940.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/13f9acc6686e79d8a96a9a99ce455920f082b07f7bd5ce0f94491163f1f10c1c.jpg",
+    "seconds": 5215.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/35b4b0b60d71f349dfd3d630b436a3a5f5e86db2290ce53b7edcfb14e0735760.jpg",
+    "seconds": 8885.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/e6f11e33441b15e6f0f7c9574c42817aa2e1a97db9c01477fcb6c97db86f15cd.jpg",
+    "seconds": 8940.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/74cf86e73cb538c5d04a5a37acb63d54a71a923dd18a313b85f70926433393f5.jpg",
+    "seconds": 8995.002
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/cdd42a72a74528205057cce0bf59a51ff494c30f9dfdc6e40d5aba3ecd8c3961.jpg",
+    "seconds": 750.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/06cd807a9d4a586fc3b7e76319f830ca15d21acad0cf500aaf0c0829747d4379.jpg",
+    "seconds": 815.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/ec3a7beb4caeaee54b635c0f66d2db66e4cee0ec67887c29972dda7d34eda379.jpg",
+    "seconds": 880.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/63cbc4f9403db4bf3f11aa4cb7ce6cf07cb8a4e7d36104bd64d554f7ed9e85c8.jpg",
+    "seconds": 6130.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/1d5eca165b68481b36cb63d2b850ecdfff47340e32b1c1645feb5725b437dfdf.jpg",
+    "seconds": 6325.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/d971b57d3d58f532570d26628049f6a93c80deece3db2c7456268d4a0525ce34.jpg",
+    "seconds": 6515.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/91bfb4bb058d1f1c2f7b583256fe6074a6c577a19c6fe2bbb5708b6164651f69.jpg",
+    "seconds": 9835.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/2a16ba4da7b5325c8494f111045c0e8008e23902e65e8b431f5e8fcbd98d5134.jpg",
+    "seconds": 9980.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "human",
+    "image": "images/be8278e2d0740375a47c2f18e8e80e143674d73006cc9aa04166dd751d65928d.jpg",
+    "seconds": 10130.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/87d3ebd2ce0384b87b5d1837cb4a1bf42a79b3fab0ea2c62db51397ddef86cf3.jpg",
+    "seconds": 11250.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/b49dea40200bedbdf726a4d54543f3f0b83bfad2eb7677152813b03ce1501a3b.jpg",
+    "seconds": 11325.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/34fa947dc088ea3bf327331ec94074c9ba7768f61b1845ff918b766b70afaac1.jpg",
+    "seconds": 11405.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/d4f15778521dc608483639dbc29795a0f7d578731f5466697f5a09d6c5aa37d2.jpg",
+    "seconds": 5465.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/4aea897e4b5af0ccda3ed7d9445fbf65e01308b7af9480e2e3ca7be8d07fee86.jpg",
+    "seconds": 5705.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "fixed_wait",
+    "origin": "human",
+    "image": "images/e9786fd6e0eee5b2f271a55ea6f481b992f87fc68a48315e8c6d10d8a8f98794.jpg",
+    "seconds": 5945.013
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/a49a6bd420aa5c73a5dd4e90e372ed43fb9c0dd99535982a922b02d1ff2ec4c5.jpg",
+    "seconds": 315.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/178755514bc4bc39387640678a6a792696495f1d47a7c3f3427a69a37d60b7e6.jpg",
+    "seconds": 755.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/488e5d76f8d582df70659e85c25c50b2e9fc5ebd8d1d795c48456c8358aa170d.jpg",
+    "seconds": 1235.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b8cefbdc63e369c80aae85e1ee6d6c107f1d58724ad665125a4de5f6f9fada16.jpg",
+    "seconds": 1735.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/29c7f0fc68cc220221297f47988135d6c3af88d4a7f6b5cc89700713ecc0b8e6.jpg",
+    "seconds": 2410.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2c5ff7ed540ce17ba4f696a6b1cca8c6cdcc13298935943d067033ff5ec44b5e.jpg",
+    "seconds": 2830.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/32c2a1b698670174bb3321919796ad7233943b25978cbfac491da7d10ce838b1.jpg",
+    "seconds": 3505.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/54446800b3868ec107d94da2182a3aaba83352cb23382ebfeb607ed89edeae5d.jpg",
+    "seconds": 3990.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/50e25b4ac889c65a27f3a402bc35543d22fbefcd1638ff6ca952a9bfe5a76659.jpg",
+    "seconds": 4515.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/dee153cfedb52cee6f6282c68161def4e0db68b44a8a79b100ee99ab12d025cc.jpg",
+    "seconds": 5315.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/fa97e64b6d10fadfb36b0d6eab51ebde1145b4a8e909dd0b0d689d6440c4dd9d.jpg",
+    "seconds": 5785.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/25e03b2635d36dcc699b46fcaf6fc99493adfc9960936cff07b8381d165ba175.jpg",
+    "seconds": 6290.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/3a1c1a5209208acb15bb1b1adc2e84a6a81b05e070ade98976475a8c908db093.jpg",
+    "seconds": 8020.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/253d986bd262eb37a1b112009ea07fd9df570bc2ff9a4f310c1bae8416d470af.jpg",
+    "seconds": 8690.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/50b5ca2230ad4db15ed90449645aabdd324ed8ca1331c49ef427c72476bc2303.jpg",
+    "seconds": 9200.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/af2b415419df8afbf2d926fdea7197d3b20f4504a4e0d8891d8ec330878f4ded.jpg",
+    "seconds": 9705.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ffa9f6f455b7d0dc713441d59ec46de0d18e38d2430fa9736cfcfd7a20e3637f.jpg",
+    "seconds": 10515.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/6d9f1a03a588a4808a22cf4833405c1c29c41f67e53fa18682277f624cc2b55e.jpg",
+    "seconds": 11440.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/73be33e7e29bccb4aec7065d27613e06a6e487e96aa1f363506baab7dc359586.jpg",
+    "seconds": 11935.018
+  },
+  {
+    "job_id": "Mark_Allen_vs_Zhang_Anda_-_2026_Round_1_Session_1_-267ba73fba",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/25cf6d2f056e0eea00e4435efbdb9671379513608771e13fedf86cef8a815dd5.jpg",
+    "seconds": 12495.018
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8849b1e8306aec306c535c536ae2071c44339a8e4d99d1ba6dcdd7746fa40577.jpg",
+    "seconds": 125.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1646df56598b82fca9a3508e6cbe887d467b473eb14566184781188338313732.jpg",
+    "seconds": 1065.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7c0df4953143c402a37d20b1dee250fc03623e100df655bffe9b9131003fbfb3.jpg",
+    "seconds": 1615.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/23e2b99ef7314f013e0042dddc5b46cbc4eae755675ecdfcf961837b6dd5b168.jpg",
+    "seconds": 2125.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/094661702d8f6ae5a4415bf357ae6a9131ff6f4c8e3322e2ce28cb7e9d51b3b3.jpg",
+    "seconds": 3040.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ef7b9dc9ef768b0054777d6627836d7002ae64119a3a78ca5b551bd4c124a488.jpg",
+    "seconds": 3470.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/cf063b1cb463685f6b253a6e08e005b028aa22dea392a8b9fb511b9a9c6b477c.jpg",
+    "seconds": 4125.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/445c3dec48443758e45f87c1414712f392448ff96437d5d2875d92152129b69e.jpg",
+    "seconds": 4580.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5d6864034239c7ac19a16ac3f4c2bcf143cb6e27b825ea3e2ad88a30131d9bf3.jpg",
+    "seconds": 6145.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/bf512e3f191c2e75252e99a3e900437c37760b22cb2b8efd6e880de4777ddc7a.jpg",
+    "seconds": 6575.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b3bb611ea6e59bf4f8d1701d9675eb538cf5ed589bfe3bb897cdd1b636bb1ffa.jpg",
+    "seconds": 7090.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e08d056314217cf6dda878f2bdcf2c2fd674753055ebde197968d79720b6356f.jpg",
+    "seconds": 7915.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/4ffdb741f13691774dbd036a040ae62180fc3a2d49c54ad4ac324d55df81dd73.jpg",
+    "seconds": 8360.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/12ded6ce40e7717796ac1406d5291fddb2a3c78e6962a022b15e5f0a0ace6b1d.jpg",
+    "seconds": 9150.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/52a55ae2b10459f65e4160935225a9a53b7b377c1e52c5da04537b49528459e7.jpg",
+    "seconds": 9665.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/59eea191db14521017501be519e26b51b2a5d2e4d292f032e34b75e83be32c80.jpg",
+    "seconds": 10105.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/379ef92e0c38e7978684693341b402ccd3d84b69bf0e1e6a9703440db4b0a623.jpg",
+    "seconds": 10905.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/625d852053b14bc5fa5fafdde7d6f903e1c579f8b5ce558954b0dc29fc6ef12d.jpg",
+    "seconds": 11365.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/65a160fb307109181ca39939af57bb71fbeb5f26aacd0d62c2a75de2b11adb6d.jpg",
+    "seconds": 12175.016
+  },
+  {
+    "job_id": "Ken_Doherty_vs_Patrick_Whelan_-_2026_Qualifying_Round_1_Session_1_-d87ab144ab",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/543c7b5b46fae43615649d86cffaf653b1102c40d7bbe78474662916007052e3.jpg",
+    "seconds": 12615.016
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/4c84ba609b8b42b377129008b9247d07f25dbca1d10b13209a9ca61a577e1d92.jpg",
+    "seconds": 335.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/68dc72f99e21fd4d2adee139a8065121110434a2443b7e0cce393fb28317ba24.jpg",
+    "seconds": 1045.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/d79799882fd5d879af7a7a540f29bad6724c32bdb5c171d8420ba12aaf2b1745.jpg",
+    "seconds": 1575.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/26e76602cd68630e23af862da05b625b909fb4412358b34d174ff78fc5a6cd83.jpg",
+    "seconds": 2085.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e9ad6a71785d72c74f82ef07c95e17c0d4cf4453764ac605e061d08eae24726a.jpg",
+    "seconds": 2575.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/cf2103466bc980a7e5e4d51f46402e44faadc05a9374b96d351468c51163e27f.jpg",
+    "seconds": 3080.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/c0c322cc17130d6df96c77a0a6e144f6c132da4b7b82ba46d369982f30202d0c.jpg",
+    "seconds": 3745.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/676318637402166d984dec9a6ab4e252b9b9add37beb5c3e59fcf2ccb46068a9.jpg",
+    "seconds": 4225.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7f071af620accdd5561cb55e6a837ebac41089dbc92388a060dfd88023a738ff.jpg",
+    "seconds": 5020.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/654e3cdd56a0f8ffcba0f6629454e4c677ad353dbf149bfda6e303a7c94ae7d8.jpg",
+    "seconds": 6675.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/334e005c2dd1ff92ead2a2993c3b4eb6b08f3cc071ec07e9d6805347ba902708.jpg",
+    "seconds": 7120.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2948e0bf94354909bd4a3579819e4a51a678077297cfed396c10bd47a45a4582.jpg",
+    "seconds": 7825.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e73635b1f3f1c4d6cbf7654468f38989e59593122c381fc8a67c0ce12986bcd6.jpg",
+    "seconds": 8465.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ec690570d0e2ec55d301c28463912d295f3515aa2874b5613e39f97d70d0d553.jpg",
+    "seconds": 8935.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5dd374b715cb636f05d8c9cd9fa4e5cb693935f45c11f73b574ffdc2b0b5a421.jpg",
+    "seconds": 9495.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2a008b2956419a9df78b64cef6a2c6a24c05091e8138fada131b901bc702df9a.jpg",
+    "seconds": 10295.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/f4da4457dc2e3c427569bb9bb2fb89ab1abafeec7c5ee442cfb20cdcde0669c0.jpg",
+    "seconds": 10770.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/514e57f0bc0122a5ece290b1e7e10c0f6d2b581889ebac11d10d3072433e0221.jpg",
+    "seconds": 11495.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/0d5dadf039ff70a5ea4ccd4f314c9e70ae5eb5edb3f84a38567c720490e52ec6.jpg",
+    "seconds": 11980.0
+  },
+  {
+    "job_id": "Mark_Williams_vs_Antoni_Kowalski_-_2026_Round_1_Session_1_-5ca3bdab23",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/28ea602627f5889246edec72390544aa525b5e14b65bb03cced036627c0c75f2.jpg",
+    "seconds": 12470.0
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/c1b858a96ce2ac6a92d05e451b7bef5b177be0350e35b00694168f25f9984daa.jpg",
+    "seconds": 200.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/9972d7ea8273240aec84247615f3b9f1c9471ee66028f6feb9c4b4a113d42b06.jpg",
+    "seconds": 670.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/c6b2b5338f9cdf957570f14c3227e71a78c91d86b7c1f64d74e5d37eb187a6d6.jpg",
+    "seconds": 1125.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/dd2dd744cde229c99c5d9521df5f582a253ed4828b744b5b81dba2b9d6e0c85d.jpg",
+    "seconds": 1575.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/812c21d27ee87f1e6ee8400dc9781d33288233cb6c721b2100b0d823a9cad343.jpg",
+    "seconds": 2375.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/c11c5019902f115341a9173761e7f99b708b882d506ad8db36302bb377f4f4d7.jpg",
+    "seconds": 2850.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5cd1f8cf3d3d695bbba6414d79b235ae0f5c9572b0582d4f50811adf05228418.jpg",
+    "seconds": 4070.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/da782fe885605aee8d940359fcde783bef210928a376f5adb8ed651329203747.jpg",
+    "seconds": 4510.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/6b3971856b1cfaba0507c9ecef5290b38444125353e282ccc59a5851a60958bf.jpg",
+    "seconds": 4950.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/abcf6118c4f640c269a652a95d617aaec57ff59ea3c284f36c1dbecd4fdadccb.jpg",
+    "seconds": 5610.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/c0b465c5ddf40b2a4bfca66083dfe957e8e44aef3337998583bef5aff022ab5a.jpg",
+    "seconds": 7320.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b607b957e8c82c5177074e8a4d611b495dfc513e64a7dc10f8e62ba007b4e03b.jpg",
+    "seconds": 7780.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/727257274bbe8c7bc6a96f14c32cc62780265899ae578fa62039432ab218532b.jpg",
+    "seconds": 8420.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/89b20603a54f873944189fbf93a8dee34301d679f42d002ca06b4268d5b645b1.jpg",
+    "seconds": 8910.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/c0196a88cea01848544027a7600be00bd649fab09c8618adc069628ad20c636b.jpg",
+    "seconds": 9865.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/98599190911b20d763463ef240aea82c45ec08316cbd5bccdf43aef9bae38f8b.jpg",
+    "seconds": 10315.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/0ebcd3f107213c9bda2af83b9dab11c3f329dd5a8fae438582eba1b3cd21ca3b.jpg",
+    "seconds": 10780.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/24ae864a2d9b889abb442e1fac9b9da9093500f426575d980518408e7f131342.jpg",
+    "seconds": 11230.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/001e83ef3c7836027208e004b6aecab0cd234493af8d7df99c4b12bcf16388ec.jpg",
+    "seconds": 11925.016
+  },
+  {
+    "job_id": "Mark_Selby_vs_Wu_Yize_-_2026_Round_2_Session_2_-1bfde106fc",
+    "cohort": "main",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/707ad966a85ffa46c60d61d9b22c9df952a688d8513bea197fe70a323b53872e.jpg",
+    "seconds": 12385.016
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/3d5362a2d3096fc5b309680f4df1ff545597449df1644f26d9b842f310bcb4da.jpg",
+    "seconds": 60.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7ccc5012837152ef3d590d5e5cc2f53d4f9c7537c2e8225ef6431b444d6f91a4.jpg",
+    "seconds": 595.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/77c42d6c04502953cd6dc0556501e49851eeac32c216d94b1b09e28d8db4a43a.jpg",
+    "seconds": 1135.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7e44f78617162a19bc4cb5f1d6ad76623adc9cb2261891ac8a8d17d71adf44f6.jpg",
+    "seconds": 1940.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2de7ebe4225de7d8ab4a4163ce8b289905ea8c56f6f49fd9712fc927b22f59bd.jpg",
+    "seconds": 2480.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/eaa221e4d8ce983575880425536a29ee8b048fe64fd4acbbc0e8b1a32a1a34e1.jpg",
+    "seconds": 3015.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/59826501a1946e42f2701aaa5b7982093171b23204016236b8e79c64445c9a78.jpg",
+    "seconds": 3685.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/02ab3ad9f8e7d75be59eaf3ced2eb2ea503af83f18e4fd9c71a8ded13d862eea.jpg",
+    "seconds": 4430.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/42ad24250ad693ff0fc24ccb5c4d655881276ed3128dd2bf3ca188bc68402006.jpg",
+    "seconds": 4965.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/85820f74ba8d1e560fbbd6ea5211f6339f98fe37fb1986d6155d9e656283ebb9.jpg",
+    "seconds": 5505.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/50f81c3bef5618f217a0e79d038e0cc25b061aaa1798c1312499cee5004fbf00.jpg",
+    "seconds": 6945.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/49f8512e537d316fe8916648a7e577f90dbd380b6dbd942151447e3c501767c6.jpg",
+    "seconds": 7485.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/d942186e7435d197d89ac22d577a48766dc8a21dc6e9654b36cae3e2b7943ef4.jpg",
+    "seconds": 8020.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/804de2a12174906c1e03b6f893b0fcc7015a6cc59c23e480789b2de9fe95041f.jpg",
+    "seconds": 8765.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/a65fe5e8ef52ed804c660eefc3a837d32e94c7fc5994dd66c863fe0d6d031b3f.jpg",
+    "seconds": 9305.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/0f4640ad32bb9a261a93da1d717da16937cc646c88d9feda4474ab5aef8703f3.jpg",
+    "seconds": 9840.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/9daeb4dd3b1a135745b78257b297cb7bcfc33e323b96c25a34a404c647ec8af2.jpg",
+    "seconds": 10650.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7a46ec80198ef44978ccf68322d6a4d67431037f661967813294a9a5d8a0684d.jpg",
+    "seconds": 11185.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/d9276d3b0dbb3b2686770bce0928c89e92f6099859fe3cffb0736ab5f1ec790a.jpg",
+    "seconds": 11930.024
+  },
+  {
+    "job_id": "Bulcsu_Revesz_vs_Craig_Steadman_-_2026_Qualifying_Round_1_Session_2_-e803983afc",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2c2cb18793d8217af2afdc8c0db51bd12d20a191961b922fc56c3105269f93ad.jpg",
+    "seconds": 12465.024
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1f575318cbdd5b3243a70e6b8f128744e74a10fdf23cd0b9996b54ff1fa2bf25.jpg",
+    "seconds": 45.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/bb727ce5c4e92d24bb6a25bd5cf611e225d37c7522ea879da3315e49c011e363.jpg",
+    "seconds": 615.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/3b864942656f4c45b0cb58207771565eaa0c59a29445c065540eecd568905b14.jpg",
+    "seconds": 1145.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/898e10a570bd87297aaa6b075059661dc6067043aa8817a8231cf3f552bcb7b0.jpg",
+    "seconds": 1645.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/6f589edb6aaaf98a493d5c0046ad5e7ee64ef30d6c37d00a5444c8623a4b5ea8.jpg",
+    "seconds": 2805.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b7ad1e3371c7ba3afc6eb5e807781bca3693339b11243fc3499e6734d7257c59.jpg",
+    "seconds": 3335.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5fe3d0ac690dda54fecca25909c51473e04b3e2c04c3e277bfddb738b8d1ad00.jpg",
+    "seconds": 4080.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/cdbf6b90296ed31b929040fe307d58ebbcb740c5d4be2b083ec6e95213c6cfbb.jpg",
+    "seconds": 4625.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ec0633ee86ed075f52b06367069cd760249cd872038cef095334b5f365e3d236.jpg",
+    "seconds": 5100.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b536e6296926d7ed779fe1141c24c10db1ad50c0f7f78f2808aa2e2da4eb704c.jpg",
+    "seconds": 5825.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/aa3cd882556c6774e4b565c109c5b1ca161f86956cea3b1b4f1477e5ff05d2b6.jpg",
+    "seconds": 6350.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/9655112c53654566511fa588a94476b8e4c39a7f6780e44b9ff5c39650486d3e.jpg",
+    "seconds": 7835.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e5cf472c884fd350bbc7d5d2f62b6f8cfeeea3412df4a041cc4567ad4fc257c9.jpg",
+    "seconds": 8335.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/33ced4a97f80fdd579812d46f915ad9d6edc36bd2d7a2abb3940941105d970ba.jpg",
+    "seconds": 8850.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/f0f3bf639ca3a9f81262b1f3c94567d8af2a3b663b4c0043de6f52d60aac5211.jpg",
+    "seconds": 9365.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/9dd687882e16787c7de1ba575881b5f4f28d5803a29e2fdd2530537a7fc8bf17.jpg",
+    "seconds": 10160.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8ec35f22518c5ede5f3e6874d9aca17127ea5dadb442fce2e73a7329eff718f4.jpg",
+    "seconds": 10650.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1b4be2154917e739cd5c59b7163ecb01bd7aab7a6b763aa908024e5d06082111.jpg",
+    "seconds": 11450.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/d13172aee30478f157e59f6cd2e4871cb0110b979a5982f2ebe472352e90057a.jpg",
+    "seconds": 11950.002
+  },
+  {
+    "job_id": "Liam_Pullen_vs_Amir_Sarkhosh_-_2026_Qualifying_Round_2_Session_2_-e255bf96bf",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/214b7b7b3960a7660649a25c16ebf8671268118bc57941d9fb3bb8ee73450a7a.jpg",
+    "seconds": 12665.002
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2ce1bf4ff9ccc7631fbe4a3a5fa2f51b287edc0a678032efe9a9b23a9a4197ea.jpg",
+    "seconds": 50.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/219bddc7bd42ad9f0f09d66d3dcaf13f6ce846a907353237a32388fdcf83fbee.jpg",
+    "seconds": 585.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/977c3a42402ec24ae9ec8b7dc9034dd7690a762c2b27e3c3e983d617599ae925.jpg",
+    "seconds": 1020.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5348d5541750b6326cd428e64cadcf4eaab05c6a4e3745be85531e4a56b1dc72.jpg",
+    "seconds": 1445.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8b0850757de2c318afa45553695f6791335fcec5d43cd6a52380d4651113d7b5.jpg",
+    "seconds": 2110.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8e4eaab6fdab2919cd49e3dd0e7689b1866f52e1224cf3ec7f759fe9f48f8431.jpg",
+    "seconds": 2735.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7dee8c1246842e51db4c13e55e06cc6d8f712484b29ff49a6550ff97c4706773.jpg",
+    "seconds": 3545.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/39bed3a071cf2f7e703825a11249474214b4c14173349dfd4eab8e647c12ab14.jpg",
+    "seconds": 3980.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/40efcbb8b87b4836115d1d9d9d9f83b7283b8bbc11dbc61d8906be246851d9cf.jpg",
+    "seconds": 4420.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5dfc252d407b038b14ede16240afd890d2cca0eced07b2ade770584317ca9bf7.jpg",
+    "seconds": 4825.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/078513bce7158076bebe44f98bd4154e3fa3ace6314d2e9f7be68b4c0dcf21e2.jpg",
+    "seconds": 6275.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/3a1a24676ab41e0be143e7ed6a47256bdb221c170edf2467a84349db3f426b58.jpg",
+    "seconds": 6970.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/44e7d1d322571dd4ad3fd89260029c5f6004f25ba81b20e2b37b481fbca8af6e.jpg",
+    "seconds": 7695.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ed26c7d18070a486d41fe9f6672d95e40d26178a674a2b94d8dd1a29f861ed2c.jpg",
+    "seconds": 8150.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b7310aac1b5dd3e336435e6f6abacf6a21f2f7ec22a06bbb1b6ec6babc1d6ae2.jpg",
+    "seconds": 8840.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/47f8d26e86c0a0a9b2e7c517fa5f5c7f75a1fe123b1716b23b0e64e52f480139.jpg",
+    "seconds": 9565.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/96b78ecf18bfe78512edee384631c8f1e3a322d4bbdfa6de150194dcee5fd7d6.jpg",
+    "seconds": 9980.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b9e7016279b2d80691f79df7d7c4aa1bf0faa48e4614bac928891c4e4e2da2f9.jpg",
+    "seconds": 10800.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/07916a2931a1dd409f3c04375dcded370d449fab8e02747bec54da1e7264c80c.jpg",
+    "seconds": 11295.0
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/67036eb5b96354fcbbf6ad26f93c62667301ce7b8560ba3c845f182a84beda1d.jpg",
+    "seconds": 11885.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/671042037a9100cbe19a171358a994e6e5f4deea4db46bd95e982f5a079ca26c.jpg",
+    "seconds": 125.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/53c969239bd0f1b47d0a6beb230acb3720e82491549850c555c474c4f5d553e8.jpg",
+    "seconds": 555.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/24ea4cdd25189b3b0eab55514bc41b25029b679e93eba30d4a4f5aeae333a306.jpg",
+    "seconds": 1005.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ee6a073520d3e77391d1197af26b8555f91ad0f0ea99f9712fcf07e639c429c7.jpg",
+    "seconds": 1675.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e44ba0d4eb89f20d8d48d8066a766781c0c04ec9bdd3361e69544fb66d6ea349.jpg",
+    "seconds": 2110.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/37f21732bdf33dc94e957bda5058244d78735f4aa847b31f86f08300638e1ef5.jpg",
+    "seconds": 2550.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/08a2ea4d0c9282d0bf987e6817f70b39e79e2de0ac97c922ecb27e3e42278976.jpg",
+    "seconds": 3410.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/6128ff8d788318a7e3b7c89c8e5be6a7341ec8324d6cb5b1183c4af5af13d44f.jpg",
+    "seconds": 4025.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1af0bcd2e0c4b642e11aa4ce6d2d7ce47ae15c50b11399209ae8d3da08020496.jpg",
+    "seconds": 4500.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8cec6c0245160d9f04ff3c9c2a3ff173ea44e46b9c5578fa88edead9f65e9119.jpg",
+    "seconds": 5255.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/b45b0795aa82187c61945fa4a4c781845041c6848a85afde18ba972249ecccf0.jpg",
+    "seconds": 6880.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/99b1ab014bc3f9b63a39e842972cf707d1aa9f81e3f7cdec8fb28e479e37471c.jpg",
+    "seconds": 7330.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/74b300007f9b2689714f17d43b4f578747f5f9b9c3ddfff6f804d58b2fac999d.jpg",
+    "seconds": 7935.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/93b5fe48b00f04bc04460e5f7e84a8ea58959eefd7f96668a575fc034f78fbf3.jpg",
+    "seconds": 8615.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/41681431b3bd50c626e0e4ef6de539c8bad05f316e361bbf2e7f907a5250a533.jpg",
+    "seconds": 9090.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/bf2ff6852f2e7dcb0378e6a4d10b1e40f7dbd8243dd7e02471f753bb6e7d2dee.jpg",
+    "seconds": 10215.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/6d8b8b5278e73b7bc558dcf993f3463de190a5b0ab66ed7ffe05b9ef4232d17e.jpg",
+    "seconds": 10670.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/9bade61b41250a4115d2140c8477f00b11f0511040011f502ef3a463ffcbee6f.jpg",
+    "seconds": 11510.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/05a90632f15d56b783fb407870c14b2c5e407aa716f139a4793ffcad89a2fb92.jpg",
+    "seconds": 11975.0
+  },
+  {
+    "job_id": "Louis_Heathcote_vs_Bulcsu_Revesz_-_2026_Qualifying_Round_2_Session_2_-ce3b55e163",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/7bc33628004f51afcd60864bc9190c3c410920c5f78fae5f39355b450bb2f920.jpg",
+    "seconds": 12450.0
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/549139379ab7b8733b67a243b70d25d41cedf9bed6ae7343d0d951581ca89892.jpg",
+    "seconds": 60.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/33280e002113cd729307dce63382a5554b2f72fd3e209bc2bc70425dc8a6524a.jpg",
+    "seconds": 575.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5ca1bd162286aebb090bd5b2de6a62c624e3e7e15588deae1e0273f4312d591f.jpg",
+    "seconds": 1090.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e9e18aba53d3521698fa61a39880ccb7a265b2ea633bd3fa479e92f3d539c956.jpg",
+    "seconds": 1955.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2ef867b2dfa6391ddd3d1f807694afbf2eb560168c1a23dc50c09b40a8c3b133.jpg",
+    "seconds": 2465.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/5c04259fd50fbf9ba37e8ec0430f9ca977a58f3c0af181da56c3e7fa8198c05e.jpg",
+    "seconds": 3160.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/fb7392738680372c806e4a4cdf48971d76be0170eb83725a344ff59534f7c549.jpg",
+    "seconds": 3775.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/03a37ce67de46afc4a0da98a5234fb3b33c993bf701dfed62befc48ff59b1911.jpg",
+    "seconds": 4285.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/018b871abd73fe406615c651560c712854957d54f5dba10a5d73da177a1b7ed5.jpg",
+    "seconds": 5795.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/0892a186fe0dad38f97c210d2e8433b895515348ac2b221f11d3ad25ee36b2ff.jpg",
+    "seconds": 6460.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/50d1f99579d02ac7108f5b2f976f332a0458ec4113742fbccc40c0e58702913f.jpg",
+    "seconds": 6955.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1e6667c4c92b5b3863577216db5e0309f3d3a0e7f46e6a7008eb59aff7033fe2.jpg",
+    "seconds": 7600.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/31be62322bcc52802aeb04eaa3d4f70b253289f3b15760462011a1a9aac0b9aa.jpg",
+    "seconds": 8095.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/193f1d94c8163cf2804ab53dc7c999e140c9e8b2d002f6e2ddafd394e7b2eae3.jpg",
+    "seconds": 8590.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/581e8d8dae4954eaef841a583f7bdb688b6a8b6fc29cae23fe2127c943e3eff7.jpg",
+    "seconds": 9360.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/07d45e455685d9120ad0fbac107ebd6e2046d5b6e7326f14e74cb8f9560d9794.jpg",
+    "seconds": 9860.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/826c110245a6e1d527ec7a9edb3eaca8498184cf04ae8c025bacf3f2f3bc078d.jpg",
+    "seconds": 10590.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/17bedf0efd9313c70fb7689a9e330f113d0b4eb73ae5ab8f524ec3949904336f.jpg",
+    "seconds": 11100.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/3e873ab9ad23e3b6bdd35c45fc969d4fb74dbc826eda91a846dfe887000e65f1.jpg",
+    "seconds": 12005.002
+  },
+  {
+    "job_id": "Stan_Moody_vs_Jiang_Jun_-_2026_Qualifying_Round_4_Session_2_-93c2ae6254",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/044a9a38078cdff2b9784555fad66c18118647c7dc639068887dc3bc866ddf7c.jpg",
+    "seconds": 12500.002
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/cf2978a2879e9227005db113c0bffd0cbc0f58cea947e185489781715e7b5121.jpg",
+    "seconds": 60.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/4c18bbddcd4ad8a0b370c708d176a2acd52dc4c47e60fc39c2bbeb87aca79b18.jpg",
+    "seconds": 675.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1c1f4d114c196b6d26e70f756fcf3e1d3403e3e00008dbf0a7e123059dd049d5.jpg",
+    "seconds": 1540.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/56ddb3302af72262a1102d394c2152b058be3b617a62d54814dff53cb259f6d5.jpg",
+    "seconds": 2135.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/443631f4da408d5b33a7b2b1257a7c61fcf998d6dd84e73c7cde1fd50a501bb5.jpg",
+    "seconds": 2705.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/93a10d32b540efa4619ee86ba3ccd688b3633d802fc58f839543df231a6d07d9.jpg",
+    "seconds": 3480.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/9495b5a942667addfbc3b1f6f975d9035e20b5807e701ec401e04e13f631165f.jpg",
+    "seconds": 3965.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/174c87013be484b1e1270ce1a9ecaec3d904cedb924d9d35684bbbf00d5611e9.jpg",
+    "seconds": 4475.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ac4f989a219e8c4bd26088c63987abe03dd88cb2234072dfbeffe55a4b4b5861.jpg",
+    "seconds": 5230.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/d464a8c9018880e9e79f9df43b64bf61921aea7c6a6313193c5936dd6bfa7510.jpg",
+    "seconds": 5650.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/2a2211cf0542b62a71b206c2e47e29978212639102321542f01041a8334d1554.jpg",
+    "seconds": 7055.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/30f7b2bec54bd59b53b2d060e0774391bc3850a2522c6c90798515a71cbe45f5.jpg",
+    "seconds": 7475.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/85130883bf270323f67bbb1c895c978eb2e3c2f2b50842e149aaa1741ee5139b.jpg",
+    "seconds": 8135.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1eb3fef10acfe6f2ae2b4e681e936392a8746ecd78af6f5963b07f09dfb4968c.jpg",
+    "seconds": 9070.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/cb6010645136ee1ca54b0419f92783a4bde82435e2f1c381f6b4a2ed7f24c2a2.jpg",
+    "seconds": 9485.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8c3df4bc0fddc75f2f174a46c92268b9656939b2d7ddc22a79e859c054dd10a7.jpg",
+    "seconds": 10395.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/129633f1ff9f3e4474c40570ceb5fdac922bdbddb955369d1dc0ca1d91bd09cd.jpg",
+    "seconds": 10815.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/831bd84e7b86df79b31a72c9448c6469f33b881f357c5b9d91ea336394cc46bb.jpg",
+    "seconds": 11455.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/f1cc7330be43b598ad96e0930b1368263bc3285f0403e1b2cd842b533432ac4a.jpg",
+    "seconds": 11870.013
+  },
+  {
+    "job_id": "Zhao_Hanyang_vs_Mahmoud_El_Hareedy_-_2026_Qualifying_Round_1_Session_1_-fe4dab516b",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/ba6faf8651455bc20bc40d5a6a24443610132dabfe67a50218019a9fc95a6d55.jpg",
+    "seconds": 12290.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e64b5e2072457cb1d4974af912c8c128e9162aa9eae48794be6aacfb14f90e5d.jpg",
+    "seconds": 185.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/a75864686731bacb58b8bb2236f181cbc0dbaf9662a2741425a8de40df9b51fa.jpg",
+    "seconds": 675.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/8c3458a648bda6acc95341d79030cb65638bdf9766be460844997b38f4200572.jpg",
+    "seconds": 1360.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/a5194ad75759a442ff85f0df5f7bf1a93efe323080f88c61d7c8e99ea7473963.jpg",
+    "seconds": 1850.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/47039dc0e3aa6d85131290a31b51787b4487980bcc5e3a1a78fb736535cb4627.jpg",
+    "seconds": 2635.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/428f9576d1a8dc50f9be73d297886ef0f1f2dfe788c5411a9b19a97651d4d50c.jpg",
+    "seconds": 3125.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/730267aa6c1bce8fa8f1b20b36bc66c9e1524f7b34a159784be77b8ded3a2dc3.jpg",
+    "seconds": 3800.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/188f7c3facafbabdbacc8229cf52e70eb86fbc6c23dc5a9c8438a2d35c000dac.jpg",
+    "seconds": 4290.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/aedb034d93032f2e02de2e5dc365a6ad2b925153039a8e6c42c99f852131f068.jpg",
+    "seconds": 4780.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e7d38bbb2014f7f54740504c383c7dfb2c91add043fe4b9a2bd83cf9dbf203f0.jpg",
+    "seconds": 6285.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/4bfabbf5d18d565f3fb8a14ae2f2e3c276258fd131b8b626a050879ec04de55d.jpg",
+    "seconds": 6775.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/d5b2576c6442449209a3d455f02dd4fc751e07356d1bcfe347292f4886feb136.jpg",
+    "seconds": 7265.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/557a9d164bab7c2cd60b5f474f4f122689707778a15bebd5337e1b807b55396a.jpg",
+    "seconds": 7985.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/1178150e26f3c4efc7f1611017b70b18fc2c78fd0c4288d1dc459204a855d4cd.jpg",
+    "seconds": 8475.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/be01d3b6751c6ef56938f77e8215a0797abddcc19345de10fe23551d5aac42dd.jpg",
+    "seconds": 9155.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e8cb9dda94f23b2a9eae3175d36b911bc7190d7d1765538ab73045760f7f95a1.jpg",
+    "seconds": 9650.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/6ec938355796ccf9bcd2f529e18c29a7f4a7e05382b10a18e574a346a3c540d6.jpg",
+    "seconds": 10485.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/377c40832c5501833615a1232493b9cabe7dd59d1199b000820ba758c8d0ac11.jpg",
+    "seconds": 10975.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/17cee03b798b758f2d91fb1415aa2836511e6c25e6ee8dd96b2e7527d147e7cb.jpg",
+    "seconds": 11795.013
+  },
+  {
+    "job_id": "Ryan_Day_vs_Ishpreet_Singh_Chadha_-_2026_Qualifying_Round_3_Session_2_-b18f816fb9",
+    "cohort": "qualifier",
+    "role": "negative",
+    "origin": "automatic_live_control_not_gt",
+    "image": "images/e3c19b957689c56feed9e178cbd2754cac3f99b22c476e3aa9a39edc89a6badd.jpg",
+    "seconds": 12285.013
+  },
+  {
+    "job_id": "Marco_Fu_vs_Liam_Davies_-_2026_Qualifying_Round_2_Session_2_-210e31b511",
+    "cohort": "qualifier",
+    "role": "wide",
+    "origin": "user_supplied_side_arena",
+    "image": "images/6d951a13bab897e1233725c772d3c9b9896c49602e5c6f5288490eb65ccb706a.png",
+    "seconds": null
+  }
+]

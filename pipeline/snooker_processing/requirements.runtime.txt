@@ -1,0 +1,8 @@
+# Frozen observed DINO runtime; GPU wheels must match the destination driver.
+numpy==2.2.6
+Pillow==11.2.1
+opencv-python-headless==4.12.0.88
+transformers==4.56.2
+torch==2.4.1
+torchvision==0.19.1
+# ffmpeg/ffprobe and Tesseract5 with eng data are external executables.

@@ -1,0 +1,18 @@
+[Unit]
+Description=Snooker whole-video worker GPU0
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=$BATCH_ROOT
+ExecStart=$PYTHON $BATCH_ROOT/code/snooker_frame_batch/worker.py --root $BATCH_ROOT --gpu GPU-REPLACE
+Restart=on-failure
+RestartSec=20
+KillMode=control-group
+TimeoutStopSec=30
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+
+[Install]
+WantedBy=default.target

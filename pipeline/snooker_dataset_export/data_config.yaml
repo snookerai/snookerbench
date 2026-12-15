@@ -1,0 +1,12 @@
+# DATA LOADING ONLY. Merge into your eventual trainer configuration.
+# Replace /absolute/path/to/bundle with the downloaded/extracted dataset directory.
+# Deliberately bypasses TaskDispatchDataset and the old single-point task adapter.
+data:
+  custom_cls:
+    path: pkg://point_cycle.datasets.rlvr_dataset
+    name: RLVRShareGPTDataset
+  train_files:
+    - /absolute/path/to/bundle/train.jsonl
+  # Held-out test.jsonl is for final evaluation, not training or reward tuning.
+  val_files: []
+  reward_fn_key: data_source

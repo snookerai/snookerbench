@@ -1,0 +1,2 @@
+source	year	match	url	expected_channel	authorization_basis
+youtube_wst	2026	world_championship/round_1/kyren_wilson_vs_stan_moody	https://www.youtube.com/watch?v=aso8u4oKi9c	wst	PENDING_RIGHTS_CONFIRMATION

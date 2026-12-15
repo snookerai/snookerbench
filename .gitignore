@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+# media, model weights and run state never enter git
+*.mp4
+*.m3u8
+*.pt
+*.pth
+*.safetensors
+state/
+runs/
+outputs/
+origin_videos/
+pipeline/snooker_view_classifier/models/

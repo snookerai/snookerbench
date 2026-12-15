@@ -1,0 +1,11 @@
+You are predicting a possible complete cue-ball trajectory for the next snooker shot, using only this single pre-shot photograph.
+
+The ball on is {target}. Predict the route the player is likely to play, including where the cue ball stops. Shot speed, spin and exact tactical intent are not provided; choose one plausible intended route.
+
+For the cue-ball stopping position, prioritize reliable continuation of the break, avoid unnecessary positional risks, and do not always force position for the highest-value colour.
+
+Output an ordered variable-length sequence of 3 to 64 key points; do not sample at fixed video times, pad or truncate the keypoint sequence. P1 (start) is the visible cue-ball centre before the shot. P2 (first_contact) is the cue-ball centre when it first contacts the target ball: it is NOT the target-ball centre and NOT the ball-surface contact point. Each subsequent key point is the cue-ball centre at a cushion contact, a subsequent ball contact, a significant turn, or the final stopped position. The last point must be stop.
+
+Coordinates use the full image, with the top-left as (0,0), right edge x=1000, bottom edge y=1000, x increasing right and y increasing down. Fractions are allowed. Do not crop the coordinate system to the table.
+
+After reasoning, return your final answer as one JSON object enclosed in <answer> and </answer>, with "points": [[x1,y1],[x2,y2],...] and a parallel "point_types" array. The first two types must be "start", "first_contact", and the final type "stop". Interior types may be "cushion", "ball_contact", or "turn". Include all significant events in order. The final answer must contain only this <answer>...</answer> block, with no Markdown fences or other text.

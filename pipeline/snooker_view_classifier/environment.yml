@@ -1,0 +1,16 @@
+name: snooker-view-dinov3
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy>=2.2,<2.3
+  - pillow>=10
+  - scikit-learn>=1.5
+  - pip:
+      - torch
+      - torchvision
+      - transformers>=4.56,<5
+      - modelscope>=1.26
+      - hdbscan>=0.8.40
+      - -e .
